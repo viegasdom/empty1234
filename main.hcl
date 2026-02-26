@@ -1,6 +1,6 @@
 resource "lab" "main" {
-  title       = "Connect Test v0.10"
-  description = "Outline the lab's learning objectives, topics, and prerequisites."
+  title       = "Connect Test v0.10 - Published"
+  description = "Updated after connecting to GitHub with mono v0.10.0"
 
   layout = resource.layout.single_panel
 
